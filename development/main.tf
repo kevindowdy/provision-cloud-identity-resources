@@ -50,3 +50,7 @@ module "github_actions_role" {
 
   depends_on = [module.github_actions_deploy_policy]
 }
+
+module "ec2_instance_role" {
+  source = "../modules/ec2-instance-role"
+}
